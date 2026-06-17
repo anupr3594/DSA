@@ -10,8 +10,6 @@ int sumofdigit(int num){
     num /= 10;
 
     digsum += lastdig;
-
-  
 }
 return digsum;
 }

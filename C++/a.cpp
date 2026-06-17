@@ -111,24 +111,29 @@
 //     return 0;
 // }
 
-#include<bits/stdc++.h>
-using namespace std;
-class Solution{
-    public:
-    int singlelements(vector<int>&arr,int n){
-        int ans = 0;
-        for(int i =0; i<n;i++){
-            ans = ans^arr[i];
-        }
-        return ans;
+// #include<bits/stdc++.h>
+// #include<stack>
+// using namespace std;
+// int main(){
+//     stack<int>st;
+//     st.push(2);
+//     st.push(8);
+//     st.push(5);
+    
+ 
 
-    }
-};
+// }
+
+#include<iostream>
+using namespace std;
 int main(){
-    vector<int>arr={1,1,2,3,3};
-    int n = 5;
-    Solution obj;
-    int k = obj.singlelements(arr,n);
-    cout<< k << endl;
-    return 0;
+    int n;
+    cin >> n;
+    for(int i = 1; i<n; i++){
+        for(int j = 1; j<n; j++){
+            cout<< "*" << " ";
+        }
+        cout << endl;
+    }
+    return  0;
 }

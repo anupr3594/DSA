@@ -49,22 +49,27 @@
 // }
 
 
+// 
+
 #include<iostream>
 using namespace std;
-
-int sumx(int a, int b){
-    int sum = 0;
-    sum =  a + b;
+int bubblesort(int arr[], int n){
+    for(int i = 0; i<n-1; i++){
+        for(int j = i; j<n; j++){
+            if(arr[i] == arr[j]){
+                swap(arr[j], arr[i]);
+            }
+        }
+        
+    }
 
 }
 int main(){
-    int a  = 10;
-    int b  = 20;
-
-    cout<< sumx(a,b);
+    int arr[] ={5,4,3,2,1};
+    int n = 5;
+    int result = bubblesort(arr,n);
+    cout<< result << " ";
     return 0;
-
 }
-
 
 

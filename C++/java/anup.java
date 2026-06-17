@@ -120,13 +120,15 @@
 //     }
 // }
 
-// public class  anup{
-//     public static void main(String[] args){
+public class  anup{
+    public static void main(String[] args){
+       int arr[] ={1,2,3,4,5};
+       int sum =0;
+       for(int i = 0;i <arr.length; i++){
+        sum+=arr[i];
+       }
+       System.out.println(sum);
+    }
+}
 
-//      int i = 0;
-//      while(i < 5){
-//         System.out.println(i);
-//         i++;
-//      }
-//     }
-// }
+

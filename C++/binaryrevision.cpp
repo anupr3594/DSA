@@ -107,15 +107,11 @@
 //     }
 //     return 0;
 // }
-
 #include<bits/stdc++.h>
 using namespace std;
-vector<int> binarysearch(vector<int> arr, int target){
-    int st = 0;
-    int end = arr.size()-1;
-    while(st <= end){
-        int mid = (st + end)/2;
-        if(target == arr[mid]) return mid;
-
-    }
+int main(){
+    int a = 10;
+    int b = 10;
+    cout<< "sum is :" << (a + b) << endl;
+    return 0;
 }

@@ -144,14 +144,10 @@
 
 // }
 #include<iostream>
-#include<string.h>
-#include<algorithm>
 using namespace std;
 int main(){
-  string ch = "anup";
-   reverse(ch.begin(),ch.end());
-   cout<< ch ;
-   return  0;
-}
 
+  return  0;
+
+}
 

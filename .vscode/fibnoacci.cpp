@@ -12,9 +12,9 @@ int printfibnoaaci(int n){
 else if(n==1){
     return 1;
 }
+return  printfibnoaaci(n-1) + printfibnoaaci(n-2);
 }
 
-return  printfibnoaaci(n-1) + printfibnoaaci(n-2);
 
 
 
